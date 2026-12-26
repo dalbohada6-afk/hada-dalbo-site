@@ -1,0 +1,6 @@
+{
+  "name": "Hada Dalbo",
+  "description": "All-in-One Online Marketplace (Wholesale & Retail) tailored for Somaliland — Hargeisa, Borama, and Burco.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
